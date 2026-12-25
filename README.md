@@ -6,7 +6,7 @@
     <a href=""><img alt="portfolio badge" src="https://img.shields.io/badge/-portfolio-green"></a>
     <br>
     <a href="https://codeforces.com/profile/HOPOLOK"><img alt="codeforces badge" src="https://img.shields.io/badge/-codeforces-%231F8ACB?logo=codeforces&logoColor=white"></a>
-    <a href="https://leetcode.com/u/HOPOLOK/"><img alt="codeforces badge" src="https://img.shields.io/badge/-leetcode-%23FFA116?logo=leetcode&logoColor=white"></a>
+    <a href="https://leetcode.com/u/HOPOLOK/"><img alt="leetcode badge" src="https://img.shields.io/badge/-leetcode-%23FFA116?logo=leetcode&logoColor=white"></a>
   </div>
   <br>
 </div>
