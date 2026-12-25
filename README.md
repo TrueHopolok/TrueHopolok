@@ -18,11 +18,13 @@
   <img alt="golang badge" src="https://img.shields.io/badge/Golang--%2300ADD8?logo=go">
   <img alt="cpp badge" src="https://img.shields.io/badge/C%2B%2B--%234287f5?logo=cplusplus&logoColor=%234287f5">
   <img alt="c badge" src="https://img.shields.io/badge/C--%23db391d?logo=c&logoColor=%23db391d">
+  <img alt="csharp badge" src="https://img.shields.io/badge/C%23--%23512BD4?logo=dotnet&logoColor=white">
   <img alt="python badge" src="https://img.shields.io/badge/Python--%23ffef40?logo=python&logoColor=%23ffef40">
   <img alt="php badge" src="https://img.shields.io/badge/PHP--%23777BB4?logo=php">
   <img alt="js badge" src="https://img.shields.io/badge/Javascript--%23F7DF1E?logo=javascript">
   <h4>Tools, libraries, frameworks</h4>
   <img alt="godot Badge" src="https://img.shields.io/badge/Godot--%23478CBF?logo=godotengine">
+  <img alt="unity badge" src="https://img.shields.io/badge/Unity--%23FFFFFF?logo=unity&logoColor=white">
   <img alt="laravel badge" src="https://img.shields.io/badge/Laravel--%23FF2D20?logo=laravel">
   <img alt="arduino badge" src="https://img.shields.io/badge/Arduino--%2300878F?logo=arduino&logoColor=%2300878F">
   <img alt="git badge" src="https://img.shields.io/badge/Git--%23F05032?logo=git">
